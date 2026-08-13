@@ -1,0 +1,10 @@
+# autonomous-proposition
+
+> A methodology for letting AI independently create high-quality exam papers. Human-AI decision separation, expert proposition norms distilled into reusable rules, full closed-loop workflow, and an experience distillation mechanism.
+
+## Key documents
+
+- [README.md](README.md): Methodology overview and quick guide.
+- [methodology.md](methodology.md): The complete proposition methodology — norm distillation, decision separation, closed-loop workflow.
+- [distillation.md](distillation.md): How proposition experience is distilled and accumulated.
+- [examples/workflow.md](examples/workflow.md): End-to-end workflow example.
