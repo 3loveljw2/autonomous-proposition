@@ -8,3 +8,5 @@
 - [methodology.md](methodology.md): The complete proposition methodology — norm distillation, decision separation, closed-loop workflow.
 - [distillation.md](distillation.md): How proposition experience is distilled and accumulated.
 - [examples/workflow.md](examples/workflow.md): End-to-end workflow example.
+- [examples/sample-paper.md](examples/sample-paper.md): Desensitized sample paper (physics, Chinese).
+- [examples/sample-paper.en.md](examples/sample-paper.en.md): Desensitized sample paper (physics, English).
