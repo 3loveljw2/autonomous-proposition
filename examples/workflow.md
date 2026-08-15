@@ -44,4 +44,6 @@ AI 主动给选项（不反问）：
 
 ## 实证产物
 
-- [sample-paper.md](sample-paper.md)：高一物理·力学基础单元测试（脱敏示例卷）——含细目表/五层审查/人机决策分离记录，演示"方法论 → 成品卷"的完整产物形态。
+- [sample-paper.md](sample-paper.md)（中文版 / Chinese）
+- [sample-paper.en.md](sample-paper.en.md)：English version of the sample paper (for international readers)
+：高一物理·力学基础单元测试（脱敏示例卷）——含细目表/五层审查/人机决策分离记录，演示"方法论 → 成品卷"的完整产物形态。
