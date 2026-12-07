@@ -74,3 +74,82 @@ Phase 7  经验沉淀：追加经验档案 → 满 N 条蒸馏 → 回流技能
 | 表述歧义 | 条件不完整/有多个答案 | 表述严谨审查 |
 | 越权决策 | AI 替学生定难度/题量 | 人机决策分离铁律 |
 | AI 痕迹 | 交付物带自对话 | 零痕迹检查 + 黑名单扫描 |
+
+---
+
+# Autonomous Proposition Methodology · Complete Version (English)
+
+> Version: V1.0 | 2026-08 | Author: Liang JiZhou
+
+## 1. Core Idea
+
+**Human–AI decision separation**: AI handles "generation and computation"; humans handle "judgment and decision."
+
+Nearly every failure mode of AI paper generation comes from overreach — the AI deciding for the student "what he needs," or deciding for the teacher "what the difficulty should be." The correct division: AI provides high-quality options and suggestions; humans make the final decisions.
+
+## 2. Ten Iron Laws
+
+1. **Proactive diagnosis first**: when a student says "I'm studying X," the AI must proactively judge the need — it may not ask back "what do you want?"
+2. **Human–AI decision separation**: AI generates and computes; the student judges and decides.
+3. **MD purity**: source files contain only content — zero format-control code (no LaTeX, no HTML, no page breaks, no hard-coded tables).
+4. **Fix-sync**: fixing the PDF requires fixing the MD source in sync; the full pipeline re-runs.
+5. **Pilot test**: before full-volume rendering of each subject/volume, one chapter must pass a pilot test (5 checks).
+6. **Search first**: before generating any knowledge content, search online for the latest textbook material; answering directly from training data is forbidden.
+7. **Zero-trace delivery**: no AI self-conversation content may appear in final deliverables.
+8. **Verified-path priority**: prefer verified paths; only when none exists, execute the standard flow.
+9. **Blocked means report**: if a tool/path/method fails mid-task, stop immediately and report — what was tried, what went wrong, the correct approach — never silently degrade.
+10. **Experience distillation**: after every delivered task, an experience entry must be archived (see distillation.md).
+
+## 3. The Five Quality Elements
+
+### 1. Exam-nature positioning
+Mock / simulation / past-exam adaptation / unit test / targeted practice — nature determines:
+- Difficulty distribution (unit tests lean foundational; simulations track the gaokao)
+- Question sources (adapted past exams vs. original)
+- Paper structure (question count, points, time)
+
+### 2. Material three-thirds system
+Question sources mixed by ratio: textbook adaptations + past-exam variations + original questions.
+- **Never copy original questions** — adaptations must change data/scenario/phrasing.
+- Textbooks are the foundation (students know them), past exams are the yardstick (closest to the real exam style), originals provide discrimination.
+
+### 3. Difficulty-ratio baseline
+Layered by goal, verifiable and adjustable:
+- Foundational : intermediate : advanced = 7:2:1 (regular papers)
+- Or 6:3:1 (selective/admission-oriented)
+- Every question carries an expected-difficulty label, checked during review.
+
+### 4. Five-layer review
+After generation, every paper passes five checks:
+1. Knowledge correctness (is the answer actually right?)
+2. Difficulty calibration (does it match the labeled difficulty?)
+3. Rigorous phrasing (no ambiguity, no loopholes)
+4. Independent answer verification (re-derived detached from the generation process)
+5. Zero AI traces (no self-conversation, no abnormal formatting)
+
+### 5. Independent answer-key verification
+Answers must never "prove themselves" — they must be independently re-derived or cross-verified with tools (e.g., calculator / symbolic computation for math).
+
+## 4. Full-Loop SOP (7 phases)
+
+```
+Phase 0  Environment self-check: rendering deps/fonts/tools ready (never start before the environment is confirmed)
+Phase 1  Needs diagnosis: proactively assess → offer options (what's the goal? remediate / prep / consolidate) → student chooses
+Phase 2  Material prep: retrieve textbooks/past exams/syllabi → three-thirds mix → finalize the question-source list
+Phase 3  Proposition: generate questions + answers against expert methodology (each labeled with difficulty/topic/source)
+Phase 4  Review: five-layer review + independent answer verification → rework if failed
+Phase 5  Rendering: pure MD source → PDF (pilot test → full volume) → validate
+Phase 6  Delivery: zero AI traces, printable, with answers and explanations
+Phase 7  Experience distillation: append experience archive → distill at N entries → backflow into skill
+```
+
+## 5. Failure-Mode Checklist (common AI paper-generation errors)
+
+| Failure mode | Symptom | Countermeasure |
+|---|---|---|
+| Knowledge hallucination | Wrong answer / wrong concept | Search first + independent answer verification |
+| Difficulty drift | Labeled "foundational" but actually beyond syllabus | Difficulty labels + review calibration |
+| Copied questions | Directly copied past-exam/textbook questions | Three-thirds system + adaptation check |
+| Ambiguous phrasing | Incomplete conditions / multiple answers | Rigorous-phrasing review |
+| Overreach | AI deciding difficulty/volume for the student | Decision-separation iron law |
+| AI traces | Deliverables contain self-conversation | Zero-trace check + blacklist scan |
