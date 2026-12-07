@@ -105,3 +105,99 @@ autonomous-proposition/
 ## License
 
 [CC BY 4.0](LICENSE)
+
+---
+
+# Autonomous Proposition · 自主命题方法论 (English Version)
+
+[![Docs Check](https://github.com/3loveljw2/autonomous-proposition/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/autonomous-proposition/actions/workflows/docs-check.yml)
+
+> A complete system for letting AI independently produce high-quality exam papers.
+
+A methodology for AI paper generation validated in real gaokao (Chinese college entrance exam) prep: a full closed loop from needs diagnosis, material retrieval, and expert proposition norms to rendering, delivery, and experience distillation. Core idea: **human–AI decision separation** — AI handles "generation and computation"; humans handle "judgment and decision."
+
+![badge](https://img.shields.io/badge/scenario-EducationAI-brightgreen) ![badge](https://img.shields.io/badge/core-HumanAI-DecisionSeparation-blue) ![badge](https://img.shields.io/badge/mechanism-ExperienceDistillation-orange)
+
+---
+
+## Quick Start (core idea in 30 seconds)
+
+```text
+Student: "I'm studying X — make me a paper"
+    │
+① Proactive diagnosis  — judge the real need (remediate? prep? error review?), no clarifying-question loops
+② Material retrieval   — search textbooks / past exams / syllabi first (never hard-code from training data)
+③ Proposition norms    — against expert methodology: exam-nature positioning / material three-thirds system / difficulty-ratio baseline
+④ Rendering & delivery — pure MD source, zero format control, printable paper out
+⑤ Experience distillation — one lesson logged per task; at N entries, distill → the skill evolves itself
+```
+
+---
+
+## 1. Human–AI Decision Separation (the core iron law)
+
+| Who | Responsible for |
+|---|---|
+| **AI** | Generating, computing, retrieving, rendering, distilling experience |
+| **Human (student)** | Judging, deciding, choosing difficulty, confirming plans |
+
+AI offers options and suggestions; the final choice is always human. This is not an efficiency compromise — it's **quality assurance**: AI misjudges student situations; nobody knows what you need better than you.
+
+## 2. The Five Quality Elements (distilled from expert methodology)
+
+1. **Exam-nature positioning**: mock / simulation / past-exam adaptation / unit test — nature determines difficulty and question sources.
+2. **Material three-thirds system**: textbook-adapted + past-exam variations + original questions, in a sane ratio; never copy original questions.
+3. **Difficulty-ratio baseline**: foundational/intermediate/advanced layered by goal (e.g., 7:2:1), verifiable.
+4. **Five-layer review**: after generating, every paper passes five checks: knowledge correctness / difficulty calibration / rigorous phrasing / independent answer verification / zero AI traces.
+5. **Independent answer-key verification**: answers are independently re-derived, never self-confirmed by the generation process.
+
+## 3. Full-Loop SOP
+
+```
+Phase 0  Environment self-check  — rendering deps/fonts/tools ready before starting
+Phase 1  Needs diagnosis         — proactively assess learning state, offer options
+Phase 2  Material prep           — textbook/past-exam/syllabus retrieval (search first; never hard-code)
+Phase 3  Proposition              — against expert methodology, generate questions + answers
+Phase 4  Review                   — five-layer review + independent answer verification
+Phase 5  Rendering                — pure MD source → PDF/Word; pilot test before full run
+Phase 6  Delivery                 — zero AI traces, printable
+Phase 7  Experience distillation  — append to experience archive → distill at N entries → backflow into skill
+```
+
+## 4. Experience Distillation (the self-evolving skill)
+
+The key difference from a one-shot question generator: **skills evolve**.
+
+```
+Every task → one experience logged (what went wrong / how solved / correct path)
+    ↓ at N entries
+Trigger distillation → extract common patterns → merge into methodology → skill v+1
+    ↓
+Skill library updates → next task uses the distilled version
+```
+
+- Experiences append-only (history stays reviewable)
+- Distillation products update the matching domain skill
+- Old versions archived, new versions live
+
+## 5. Zero-Trace Delivery (the integrity baseline)
+
+- No AI self-conversation traces in any deliverable
+- Pure source files: zero LaTeX control, zero hard-coded formatting
+- Fix-sync: fix the renderer, re-sync the source, re-run the whole pipeline
+
+---
+
+## Who it's for
+
+- **Edtech developers**: adding autonomous question generation to your product
+- **Learners**: targeted practice papers from AI
+- **Researchers**: a reference pattern for human–AI collaborative propositioning
+
+---
+
+⭐ Star it if the methodology helps.
+
+## License
+
+[CC BY 4.0](LICENSE)
