@@ -1,5 +1,7 @@
 # 自主命题方法论 · Autonomous Proposition
 
+[![Docs Check](https://github.com/3loveljw2/autonomous-proposition/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/autonomous-proposition/actions/workflows/docs-check.yml)
+
 > 让 AI 独立完成高质量出卷的完整体系。
 
 一套经真实高考备考场景验证的 AI 出卷方法论：从需求诊断、素材检索、命题规范、渲染交付到经验蒸馏的**全流程闭环**。核心思想：**人机决策分离**——AI 负责"生成与计算"，人负责"判断与决策"。
