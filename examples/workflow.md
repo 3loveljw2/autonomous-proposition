@@ -47,3 +47,54 @@ AI 主动给选项（不反问）：
 - [sample-paper.md](sample-paper.md)（中文版 / Chinese）
 - [sample-paper.en.md](sample-paper.en.md)：English version of the sample paper (for international readers)
 ：高一物理·力学基础单元测试（脱敏示例卷）——含细目表/五层审查/人机决策分离记录，演示"方法论 → 成品卷"的完整产物形态。
+
+---
+
+# End-to-End Workflow Example (English Version)
+
+> Scenario: a student says "I'm studying derivatives — make me a consolidation paper."
+
+## Phase 0 · Environment self-check
+- ✅ Rendering dependencies ready (reportlab/fonts)
+- ✅ Question-bank index available
+- → Begin
+
+## Phase 1 · Needs diagnosis
+The AI proactively offers options (no clarifying-question loops):
+- A. Unit consolidation paper (70% foundational): for students who just finished derivative basics
+- B. Advanced mock paper (60% foundational): for pre-exam sprint
+- C. Error-targeted paper: the student provides an error list
+→ Student chooses A
+
+## Phase 2 · Material prep
+- Retrieve the textbook derivatives chapter → pick 3 concept questions (adapted)
+- Retrieve recent past-exam papers → pick 3 derivative variations (changed data/scenarios)
+- 4 original questions (different topic combinations)
+- Ratio: textbook 3 : past-exam 3 : original 4 (three-thirds system)
+
+## Phase 3 · Proposition
+- 10 questions, each labeled: topic / difficulty (foundational/intermediate/advanced) / source (adapted from / original)
+- Answers + explanations written independently
+
+## Phase 4 · Review
+1. Knowledge correctness: recompute every question ✅
+2. Difficulty calibration: 7 foundational / 2 intermediate / 1 advanced (7:2:1) ✅
+3. Rigorous phrasing: no ambiguity ✅
+4. Independent answer verification: cross-checked with symbolic computation ✅
+5. Zero AI traces: scan finds no self-conversation ✅
+
+## Phase 5 · Rendering
+- MD source → pilot test (question 1 rendered, 5 checks) ✅ → full-volume rendering → PDF validation
+
+## Phase 6 · Delivery
+- Paper PDF + answer PDF, printable, no AI traces
+
+## Phase 7 · Experience distillation
+- Append 1 experience entry: "derivative graph questions render with oversized formula spacing" → correct path recorded
+- Archive 10/10 → distillation triggers → methodology V1.0 → V1.1
+
+## Delivered artifacts
+
+- [sample-paper.md](sample-paper.md) (Chinese version)
+- [sample-paper.en.md](sample-paper.en.md): English version of the sample paper (for international readers)
+: a desensitized Grade-10 physics · mechanics unit test — including the specification table, five-layer review record, and human–AI decision-separation log, demonstrating the complete "methodology → finished paper" artifact.
