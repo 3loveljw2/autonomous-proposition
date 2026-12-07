@@ -51,3 +51,59 @@ AI 出卷的每次任务都会遇到新问题（某个题型渲染出错、某�
 ## 五、与开源的关系
 
 本仓库开源的"蒸馏机制"是框架——任何人用它，都能让**自己的**出卷系统越用越强，而不需要复制任何人的私有经验数据。
+
+---
+
+# Experience Distillation Mechanism, in Detail (English Version)
+
+> Make the "paper-generation skill" stronger with every use — the core mechanism distinguishing this system from a one-shot tool.
+
+## 1. Why distillation is needed
+
+Every AI paper-generation task encounters new problems (a question type renders wrong, a subject's difficulty calibration is off, a tool path fails). If these experiences scatter, the same pits get stepped in next time; if they're all piled together, things get messier and messier.
+
+**Distillation = refining scattered experiences into reusable methodology, flowing back into the skill itself.**
+
+## 2. The closed loop
+
+```
+Task completed
+    │
+    ├─ ① Write an experience entry (append one):
+    │     [Problem] what was encountered
+    │     [Correct path] how it was solved
+    │     [Wrong path] what pit was stepped in (recorded as a pair)
+    │
+    ▼
+Experience archive grows (1 entry per task)
+    │
+    ├─ ② At N entries, distillation triggers (e.g., 10):
+    │     read all entries → extract common patterns → classify
+    │     (operational → into SOP / quality → into review checklist / tooling → into environment docs)
+    │
+    ▼
+Distillation products
+    │
+    ├─ ③ Merge into the methodology: skill version +1 (V1.0 → V1.1)
+    │     full version goes into the skill library + version number; old version archived
+    │
+    ▼
+Skill updated
+    │
+    └─ ④ The next task uses the distilled version → new experiences keep accumulating
+```
+
+## 3. Three principles
+
+1. **Append-only**: the experience archive is a running log — add, never delete (history stays reviewable).
+2. **Correct/wrong paths recorded as pairs**: recording only "how to do it right" isn't enough — you must also record "how it was done wrong"; the wrong path is the key to preventing repeats.
+3. **Products routed by nature**: distilled experience goes to different homes by nature (operational → SOP, quality → review standards, tooling → environment docs) instead of piling into one file.
+
+## 4. Effect
+
+- Each distillation round, the skill gets a notch "stronger": stricter review, fewer pits, faster delivery.
+- After 10 rounds of distillation, what the skill has accumulated is **real pit-stepping experience**, not theory — that's the deepest moat.
+
+## 5. Relationship to open source
+
+What this repository open-sources is the distillation *framework* — anyone using it can make their *own* paper-generation system stronger with use, without copying anyone's private experience data.
