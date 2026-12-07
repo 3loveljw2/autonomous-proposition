@@ -10,3 +10,18 @@
 - [examples/workflow.md](examples/workflow.md): End-to-end workflow example.
 - [examples/sample-paper.md](examples/sample-paper.md): Desensitized sample paper (physics, Chinese).
 - [examples/sample-paper.en.md](examples/sample-paper.en.md): Desensitized sample paper (physics, English).
+
+---
+
+# autonomous-proposition · 中文说明
+
+> 一套让 AI 独立完成高质量出卷的方法论：人机决策分离、蒸馏专家命题规范为可复用规则、全流程闭环、经验蒸馏机制。
+
+## 关键文档
+
+- [README.md](README.md)：方法论总览与快速上手指南。
+- [methodology.md](methodology.md)：完整命题方法论——规范蒸馏、决策分离、闭环流程。
+- [distillation.md](distillation.md)：命题经验如何蒸馏与积累。
+- [examples/workflow.md](examples/workflow.md)：端到端出卷流程示例。
+- [examples/sample-paper.md](examples/sample-paper.md)：脱敏示例卷（物理，中文）。
+- [examples/sample-paper.en.md](examples/sample-paper.en.md)：脱敏示例卷（物理，英文）。
