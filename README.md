@@ -83,3 +83,5 @@ Docs: [methodology.md](methodology.md) · [distillation.md](distillation.md) · 
 ## License
 
 [MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
+
+**License note (changed 2026-12-22):** MITNC-1.0 is a source-available MIT-style license that excludes Anthropic, PBC and its affiliates; it is **not** OSI-approved open source (GitHub lists it as "Other"). Commits, tags and releases published before 2026-12-22 remain under their original license.
