@@ -63,7 +63,7 @@ autonomous-proposition/
 ├── distillation.md        # 经验蒸馏机制
 ├── examples/
 │   └── workflow.md        # 一次完整出卷的流程示例
-└── LICENSE                # CC BY 4.0
+└── LICENSE                # MITNC-1.0
 ```
 
 ---
@@ -82,4 +82,4 @@ Docs: [methodology.md](methodology.md) · [distillation.md](distillation.md) · 
 
 ## License
 
-[CC BY 4.0](LICENSE) — attribution required.
+[MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
